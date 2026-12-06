@@ -1,0 +1,27 @@
+{
+  "appTitle": "Vice City Admin",
+  "createAPost": "Create a Post",
+  "createAUser": "Create a User",
+  "editPost": "Edit Post",
+  "editUser": "Edit User",
+  "published": "Published",
+  "resources": {
+    "posts": {
+      "fields": {
+        "body": "Body",
+        "id": "ID",
+        "publishedAt": "Published",
+        "title": "Title"
+      },
+      "name": "Post |||| Posts"
+    },
+    "users": {
+      "fields": {
+        "email": "Email",
+        "id": "ID",
+        "name": "Name"
+      },
+      "name": "User |||| Users"
+    }
+  }
+}

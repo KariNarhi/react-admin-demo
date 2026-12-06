@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "oxc", "typescript"],
+  "rules": {
+    "react/rules-of-hooks": "error"
+  },
+  "overrides": [
+    {
+      // Playwright fixtures take a callback named `use`, which the rule mistakes for React's `use`.
+      "files": ["e2e/**"],
+      "rules": { "react/rules-of-hooks": "off" }
+    }
+  ],
+  "ignorePatterns": [
+    "dist",
+    "coverage",
+    "reports",
+    "playwright-report",
+    "test-results",
+    ".vitest"
+  ]
+}

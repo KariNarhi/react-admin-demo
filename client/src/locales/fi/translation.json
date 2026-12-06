@@ -1,0 +1,27 @@
+{
+  "appTitle": "Vice City Admin",
+  "createAPost": "Luo julkaisu",
+  "createAUser": "Luo käyttäjä",
+  "editPost": "Muokkaa julkaisua",
+  "editUser": "Muokkaa käyttäjää",
+  "published": "Julkaistu",
+  "resources": {
+    "posts": {
+      "fields": {
+        "body": "Sisältö",
+        "id": "ID",
+        "publishedAt": "Julkaistu",
+        "title": "Otsikko"
+      },
+      "name": "Julkaisu |||| Julkaisut"
+    },
+    "users": {
+      "fields": {
+        "email": "Sähköposti",
+        "id": "ID",
+        "name": "Nimi"
+      },
+      "name": "Käyttäjä |||| Käyttäjät"
+    }
+  }
+}
